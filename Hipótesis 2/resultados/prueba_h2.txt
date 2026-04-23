@@ -1,0 +1,6 @@
+Hipótesis 2
+Método: Mann-Whitney U
+Estadístico U: 536.5000
+p valor unilateral: 1.922e-46
+Decisión: Se rechaza H0
+Conclusión: La Red X presenta una latencia significativamente menor que la Red Y.
