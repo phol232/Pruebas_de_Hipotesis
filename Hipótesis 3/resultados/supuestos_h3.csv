@@ -1,0 +1,5 @@
+grupo,estadistico,p_valor,normalidad_al_5pct
+AES-256,0.9957,0.9413,Sí
+RSA-2048,0.9853,0.1117,Sí
+ChaCha20,0.9925,0.6243,Sí
+Levene,33.5165,2.737e-14,Varianzas desiguales

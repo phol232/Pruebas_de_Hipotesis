@@ -1,0 +1,7 @@
+Hipótesis 3
+Método: ANOVA de una vía
+Estadístico F: 2059.9760
+p valor bilateral: 2.613e-226
+Eta cuadrado: 0.9021
+Decisión: Se rechaza H0
+Conclusión: Existen diferencias significativas en el consumo de CPU entre los algoritmos evaluados.

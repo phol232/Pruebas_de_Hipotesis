@@ -1,0 +1,4 @@
+comparacion,diferencia_media,p_valor,ic_95_inferior,ic_95_superior,diferencia_significativa
+AES-256 vs RSA-2048,-13.3780,0.000e+00,-13.9845,-12.7715,Sí
+AES-256 vs ChaCha20,1.7553,9.710e-11,1.1488,2.3618,Sí
+RSA-2048 vs ChaCha20,15.1333,0.000e+00,14.5268,15.7398,Sí
