@@ -1,0 +1,4 @@
+grupo,estadistico,p_valor,normalidad_al_5pct
+Algoritmo A,0.9907,0.4280,Sí
+Algoritmo B,0.9870,0.1760,Sí
+Levene,3.2919,0.0706,Varianzas iguales

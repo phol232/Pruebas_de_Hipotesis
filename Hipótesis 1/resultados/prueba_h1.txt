@@ -1,0 +1,9 @@
+Hipótesis 1
+Método: t-Student independiente
+Estadístico t: 18.6639
+gl: 298.0000
+p valor unilateral: 2.487e-52
+Diferencia de medias (A - B): 64.3813
+IC 95% de la diferencia: [57.5929, 71.1698]
+Decisión: Se rechaza H0
+Conclusión: El Algoritmo A es significativamente más rápido que el Algoritmo B.
