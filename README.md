@@ -47,6 +47,3 @@ python3 pipeline.py
 
 El pipeline regenera los archivos operativos del entregable y actualiza el consolidado general.
 
-## Versionamiento
-
-La evidencia de organización, commits y publicación en GitHub está documentada en [docs/EVIDENCIA_VERSIONAMIENTO.md](docs/EVIDENCIA_VERSIONAMIENTO.md).
