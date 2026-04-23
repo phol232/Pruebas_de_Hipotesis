@@ -1,0 +1,4 @@
+grupo,estadistico,p_valor,normalidad_al_5pct
+Solicitudes concurrentes,0.9575,0.2662,Sí
+Tiempo de respuesta,0.9590,0.2922,Sí
+Residuales del ajuste lineal,0.9539,0.2147,Sí

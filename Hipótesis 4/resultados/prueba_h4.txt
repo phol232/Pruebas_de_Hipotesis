@@ -1,0 +1,9 @@
+Hipótesis 4
+Método: Correlación de Pearson
+Coeficiente r: 0.9996
+p valor unilateral: 3.757e-45
+IC 95% para r: [0.9991, 0.9998]
+Fuerza de la relación: muy fuerte
+Posibles outliers influyentes: 0
+Decisión: Se rechaza H0
+Conclusión: Existe una correlación lineal positiva significativa entre las solicitudes concurrentes y el tiempo de respuesta.
